@@ -1,0 +1,17 @@
+{
+  "code-runner.runOnSave": false,
+  "runOnSave.onlyRunOnManualSave": true,
+  "runOnSave.commands": [
+    {
+      "languages": [
+        "python"
+      ],
+      "command": "& \"${command:python.interpreterPath}\" -u \"${file}\"",
+      "runIn": "terminal"
+    }
+  ],
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true
+  }
+}
