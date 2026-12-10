@@ -1,7 +1,6 @@
 {
   "recommendations": [
     "ms-python.python",
-    "ms-python.black-formatter",
-    "pucelle.run-on-save"
+    "ms-python.black-formatter"
   ]
 }
