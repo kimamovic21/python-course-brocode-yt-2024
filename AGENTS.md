@@ -1,8 +1,8 @@
-# Upute za Codex i AI agente
+# Instructions for Codex and AI Agents
 
-- Održavaj postojeće numerirane mape lekcija, s `main.py` i detaljnim `README.md` u svakoj mapi.
-- U `README.md` lekcije objasni svaki primjer i dodaj korisne, pouzdane izvore za temu ili paket koji se koristi.
-- Python primjere piši kratko i čitko; ne dodaj komentare u Python datoteke. Stavi objašnjenja u README.
-- Ne dodaj Jupyter biljeznice bez potrebe; `.py` primjer i README su zadani format lekcije.
-- Zadrži VS Code konfiguraciju za Black formatiranje i automatsko pokretanje spremljenih datoteka `main.py`.
-- Ne kopiraj kod ni tekst iz vanjskih repozitorija. Koristi ih kao referencu i navedi poveznicu kada je relevantno.
+- Maintain the existing numbered lesson folders, with a `main.py` and a detailed `README.md` in each folder.
+- Explain every example in the lesson README and include useful, reliable resources for the topic or package.
+- Keep Python examples short and readable. Do not add comments to Python files; put explanations in the README.
+- Do not add Jupyter notebooks without a clear need; `.py` examples and READMEs are the default lesson format.
+- Preserve the VS Code Black formatting and automatic run-on-save behavior for Python files.
+- Do not copy code or text from external repositories. Use them as references and include links when relevant.

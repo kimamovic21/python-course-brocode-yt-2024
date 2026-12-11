@@ -22,6 +22,16 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [14-email-slicer](./14-email-slicer/) | Extracting username and domain from an email-like string |
 | [15-format](./15-format/) | Formatting numeric values in f-strings |
 | [16-while](./16-while/) | Repeating code with `while` loops |
+| [17-interest-calculator](./17-interest-calculator/) | Calculating compound interest |
+| [18-for](./18-for/) | Iterating over ranges and strings with `for` loops |
+| [19-nested-loops](./19-nested-loops/) | Practicing loops and nested iteration |
+| [20-timer](./20-timer/) | Counting down a duration in seconds |
+| [21-lists-sets-tuples](./21-lists-sets-tuples/) | Introducing sets and collection operations |
+| [22-shopping-cart](./22-shopping-cart/) | Collecting items and calculating a shopping total |
+| [23-2d-collections](./23-2d-collections/) | Storing and iterating over nested lists |
+| [24-quiz-game](./24-quiz-game/) | Building multiple-choice quizzes with tuples and loops |
+| [25-dictionaries](./25-dictionaries/) | Storing and retrieving key-value pairs |
+| [26-concession-stand-program](./26-concession-stand-program/) | Building a menu, cart, and running total |
 
 New lessons will be added to numbered folders using the same structure.
 
