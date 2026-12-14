@@ -32,6 +32,15 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [24-quiz-game](./24-quiz-game/) | Building multiple-choice quizzes with tuples and loops |
 | [25-dictionaries](./25-dictionaries/) | Storing and retrieving key-value pairs |
 | [26-concession-stand-program](./26-concession-stand-program/) | Building a menu, cart, and running total |
+| [27-random-numbers](./27-random-numbers/) | Selecting and shuffling random values |
+| [28-number-guessing-game](./28-number-guessing-game/) | Guessing a randomly selected number |
+| [29-rock-paper-scissors-game](./29-rock-paper-scissors-game/) | Playing Rock Paper Scissors against the computer |
+| [30-dice-roller-program](./30-dice-roller-program/) | Rolling dice, drawing faces, and totaling results |
+| [31-encryption-program](./31-encryption-program/) | Demonstrating a basic substitution cipher |
+| [32-functions](./32-functions/) | Defining functions, parameters, and return values |
+| [33-default-arguments](./33-default-arguments/) | Using optional function parameters with defaults |
+| [34-keyword-arguments](./34-keyword-arguments/) | Passing arguments by parameter name |
+| [35-args-kwargs](./35-args-kwargs/) | Accepting a variable number of positional and keyword arguments |
 
 New lessons will be added to numbered folders using the same structure.
 
