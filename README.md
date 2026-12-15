@@ -41,6 +41,16 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [33-default-arguments](./33-default-arguments/) | Using optional function parameters with defaults |
 | [34-keyword-arguments](./34-keyword-arguments/) | Passing arguments by parameter name |
 | [35-args-kwargs](./35-args-kwargs/) | Accepting a variable number of positional and keyword arguments |
+| [36-iterables](./36-iterables/) | Iterating over lists, tuples, dictionaries, and strings |
+| [37-membership-operators](./37-membership-operators/) | Checking whether values are present in collections |
+| [38-list-comprehensions](./38-list-comprehensions/) | Creating and filtering lists with comprehensions |
+| [39-match-case-statements](./39-match-case-statements/) | Matching values with `match` and `case` patterns |
+| [40-modules](./40-modules/) | Importing and using built-in and custom modules |
+| [41-scope-resolution](./41-scope-resolution/) | Understanding local, enclosing, global, and built-in scopes |
+| [42-if-name-main](./42-if-name-main/) | Separating reusable module code from direct execution |
+| [43-credit-card-validator](./43-credit-card-validator/) | Demonstrating Luhn checksum validation and masking |
+| [44-banking-program](./44-banking-program/) | Building a menu-driven banking simulation |
+| [45-slot-machine](./45-slot-machine/) | Simulating slot spins, wagers, and payouts |
 
 New lessons will be added to numbered folders using the same structure.
 
@@ -52,6 +62,7 @@ Python 3 and VS Code with the Python extension are required. Open the repository
 - To run a file without changing it, use the Python extension's **Run Python File** button in the editor, or open the integrated terminal at the repository root and run `python .\06-if-statements\main.py` (replace the path with the lesson file you want to run).
 - If a program uses `input()`, enter your answers in the integrated terminal.
 - Python files are formatted on save. To format a file manually, press **Shift+Alt+F**.
+- Python `__pycache__` directories are ignored by Git throughout the repository.
 - Recommended VS Code extensions are listed in `.vscode/extensions.json`.
 
 The first time you open the project, install the recommended extensions if VS Code prompts you to do so.
