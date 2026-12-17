@@ -51,6 +51,12 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [43-credit-card-validator](./43-credit-card-validator/) | Demonstrating Luhn checksum validation and masking |
 | [44-banking-program](./44-banking-program/) | Building a menu-driven banking simulation |
 | [45-slot-machine](./45-slot-machine/) | Simulating slot spins, wagers, and payouts |
+| [46-hangman-gam](./46-hangman-gam/) | Building a word-guessing game with random words |
+| [47-python-oop](./47-python-oop/) | Defining classes, attributes, and instance methods |
+| [48-class-variables](./48-class-variables/) | Sharing data across class instances |
+| [49-inheritance](./49-inheritance/) | Reusing attributes and methods through inheritance |
+| [50-multiple-inheritance](./50-multiple-inheritance/) | Inheriting behavior from multiple parent classes |
+| [51-abstract-classes](./51-abstract-classes/) | Defining required interfaces with abstract base classes |
 
 New lessons will be added to numbered folders using the same structure.
 
