@@ -57,6 +57,15 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [49-inheritance](./49-inheritance/) | Reusing attributes and methods through inheritance |
 | [50-multiple-inheritance](./50-multiple-inheritance/) | Inheriting behavior from multiple parent classes |
 | [51-abstract-classes](./51-abstract-classes/) | Defining required interfaces with abstract base classes |
+| [52-super](./52-super/) | Calling parent class methods with `super()` |
+| [53-polymorphism](./53-polymorphism/) | Using a shared method across different object types |
+| [54-duck-typing](./54-duck-typing/) | Relying on supported behavior rather than object type |
+| [55-aggregation](./55-aggregation/) | Modeling a collection of related objects |
+| [56-composition](./56-composition/) | Building objects from other objects |
+| [57-nested-classes](./57-nested-classes/) | Grouping a helper class inside another class |
+| [58-static-methods](./58-static-methods/) | Defining class utility methods without instance state |
+| [59-class-methods](./59-class-methods/) | Working with class-level data through class methods |
+| [60-magic-methods](./60-magic-methods/) | Customizing object initialization, display, and equality |
 
 New lessons will be added to numbered folders using the same structure.
 
