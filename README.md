@@ -66,6 +66,25 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [58-static-methods](./58-static-methods/) | Defining class utility methods without instance state |
 | [59-class-methods](./59-class-methods/) | Working with class-level data through class methods |
 | [60-magic-methods](./60-magic-methods/) | Customizing object initialization, display, and equality |
+| [61-decorators](./61-decorators/) | Wrapping functions to extend their behavior |
+| [62-property](./62-property/) | Reading, validating, and deleting attributes with properties |
+| [63-lambda](./63-lambda/) | Creating short anonymous functions with lambda expressions |
+| [64-sorting](./64-sorting/) | Sorting collections and objects with keys |
+| [65-zip](./65-zip/) | Pairing related items from multiple iterables |
+| [66-recursion](./66-recursion/) | Solving problems with functions that call themselves |
+| [67-exception-handling](./67-exception-handling/) | Handling expected runtime errors with `try` and `except` |
+| [68-file-detection](./68-file-detection/) | Checking whether paths exist and identify files or directories |
+| [69-writing-files](./69-writing-files/) | Writing text, JSON, and CSV files inside the lesson folder |
+| [70-reading-files](./70-reading-files/) | Reading text, JSON, and CSV files created by lesson 69 |
+| [71-execution-time](./71-execution-time/) | Measuring elapsed time with `time.perf_counter()` |
+| [72-dates-times](./72-dates-times/) | Creating, formatting, and comparing dates and times |
+| [73-alarm-clock](./73-alarm-clock/) | Playing an alarm using `datetime` and Pygame |
+| [74-iterators](./74-iterators/) | Creating an iterator that produces dice rolls |
+| [75-generators](./75-generators/) | Using dataclasses for generated methods and validation |
+| [76-generator-expressions](./76-generator-expressions/) | Generating numbers and reading lines lazily |
+| [77-data-classes](./77-data-classes/) | Counting and reading files with generator functions |
+| [78-multithreading](./78-multithreading/) | Running concurrent tasks with threads |
+| [79-request-api-data](./79-request-api-data/) | Requesting Pokémon data from an API |
 
 New lessons will be added to numbered folders using the same structure.
 
