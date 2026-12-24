@@ -85,6 +85,15 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [77-data-classes](./77-data-classes/) | Counting and reading files with generator functions |
 | [78-multithreading](./78-multithreading/) | Running concurrent tasks with threads |
 | [79-request-api-data](./79-request-api-data/) | Requesting Pokémon data from an API |
+| [80-pyqt5-gui-intro](./80-pyqt5-gui-intro/) | Creating a desktop window with PyQt5 |
+| [81-pyqt5-labels](./81-pyqt5-labels/) | Displaying and styling text with QLabel |
+| [82-pyqt5-images](./82-pyqt5-images/) | Displaying an image with QPixmap and QLabel |
+| [83-pyqt5-layout-managers](./83-pyqt5-layout-managers/) | Arranging widgets with Qt layout managers |
+| [84-pyqt5-buttons](./84-pyqt5-buttons/) | Responding to button clicks with Qt signals |
+| [85-pyqt5-checkboxes](./85-pyqt5-checkboxes/) | Responding to checkbox state changes |
+| [86-pyqt5-radio-buttons](./86-pyqt5-radio-buttons/) | Grouping independent radio button choices |
+| [87-pyqt5-line-edits](./87-pyqt5-line-edits/) | Reading text input with QLineEdit |
+| [88-pyqt5-css-styles](./88-pyqt5-css-styles/) | Styling widgets with Qt style sheets |
 
 New lessons will be added to numbered folders using the same structure.
 
@@ -112,3 +121,4 @@ Project-specific instructions are in [AGENTS.md](./AGENTS.md) (Codex), [CLAUDE.m
 - Course followed: [Bro Code - Python Full Course on YouTube](https://www.youtube.com/watch?v=ix9cRaBkVe0)
 - [PavanMudigonda/python-bro-code](https://github.com/PavanMudigonda/python-bro-code) — a reference for the topic sequence; examples in this repository are written independently.
 - [Python documentation](https://docs.python.org/3/)
+- [PyQt5 on PyPI](https://pypi.org/project/PyQt5/)
