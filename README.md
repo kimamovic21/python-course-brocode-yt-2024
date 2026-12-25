@@ -94,6 +94,11 @@ Learning materials for Python based on [Bro Code's Python Full Course on YouTube
 | [86-pyqt5-radio-buttons](./86-pyqt5-radio-buttons/) | Grouping independent radio button choices |
 | [87-pyqt5-line-edits](./87-pyqt5-line-edits/) | Reading text input with QLineEdit |
 | [88-pyqt5-css-styles](./88-pyqt5-css-styles/) | Styling widgets with Qt style sheets |
+| [89-digital-clock-program](./89-digital-clock-program/) | Displaying the current time with a PyQt5 timer |
+| [90-stopwatch-program](./90-stopwatch-program/) | Building a stopwatch with PyQt5 |
+| [91-weather-api-app](./91-weather-api-app/) | Displaying current weather from the OpenWeather API |
+| [92-qr-codes](./92-qr-codes/) | Generating QR code images from user input |
+| [93-music-player](./93-music-player/) | Playing MP3 files with Pygame |
 
 New lessons will be added to numbered folders using the same structure.
 
@@ -122,3 +127,4 @@ Project-specific instructions are in [AGENTS.md](./AGENTS.md) (Codex), [CLAUDE.m
 - [PavanMudigonda/python-bro-code](https://github.com/PavanMudigonda/python-bro-code) — a reference for the topic sequence; examples in this repository are written independently.
 - [Python documentation](https://docs.python.org/3/)
 - [PyQt5 on PyPI](https://pypi.org/project/PyQt5/)
+- [OpenWeather](https://openweathermap.org/) — weather data for the weather app.
